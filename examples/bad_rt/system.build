@@ -1,0 +1,12 @@
+# QNX IFS buildfile with classic mistakes
+[virtual=x86_64,bios] .bootstrap = {
+    startup-x86_64
+    PATH=/proc/boot procnto-smp-instr
+}
+[+script] .script = {
+    devc-con
+    reopen /dev/con1
+}
+/bin/controller = controller
+/bin/controller = controller-v2
+/etc/startup.sh = startup.sh
